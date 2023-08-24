@@ -59,7 +59,7 @@ public String renderHook() {
     return "{ corruptionhades.hook.HookListener.onRender2D($$0); }";
 }
 ```
-For accessing the method parameters we use standard Java parameter accessing aka $$parameter number (starting at 0)
+For accessing the method parameters we use standard Java parameter accessing aka $$parameter number (starting at 0).
 Now just register it in the HookManager and we are all done!
 
 ![image](https://github.com/CorruptionHades/InjectionTemplate/assets/96599430/0e913d67-2d2c-4a05-9836-c11457e46530)
